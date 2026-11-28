@@ -1,0 +1,22 @@
+p {
+    font-size: 20px;
+}
+
+h2 {
+    color: red;
+}
+  
+p {
+    border: solid 1px;
+}
+.heading1{
+    color: red ;
+     
+}
+#shape{
+    color: red;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%S;
+}
+

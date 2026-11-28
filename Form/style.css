@@ -1,0 +1,18 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.Form{
+    background-color: azure;
+    justify-content: center;
+    padding: 20px;
+}
+#area{
+    border-radius: 10px;
+}
+h1{
+    color: brown;
+    justify-content: center;
+    display: flex;
+    font: optional;
+}
